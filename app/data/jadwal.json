@@ -1,0 +1,74 @@
+[
+  {
+    "day": "Monday",
+    "isToday": false,
+    "schedule": [
+      {
+        "subject": "Analisa dan Perancangan Sistem Informasi",
+        "time": "07:30 - 10:00",
+        "lecturer": "Fatima Felawati, S.Kom., M.Kom",
+        "room": "Lantai 6 Wing B-607"
+      },
+      {
+        "subject": "Manajemen Proyek Sistem Informasi",
+        "time": "10:10 - 12:40",
+        "lecturer": "Yayan Agusdi, M.Kom",
+        "room": "Lantai 6 Wing B-607"
+      }
+    ]
+  },
+  {
+    "day": "Tuesday",
+    "isToday": false,
+    "schedule": [
+      {
+        "subject": "Bahasa Arab",
+        "time": "07:30 - 09:10",
+        "lecturer": "Raden Muhammad Ardiansyah Kurniawan, M.Hum",
+        "room": "Lantai 6 Wing B-607"
+      },
+      {
+        "subject": "Sistem Operasi",
+        "time": "09:30 - 12:00",
+        "lecturer": "Bastomi Baharsyah, M.Kom",
+        "room": "Lantai 6 Wing B-607"
+      }
+    ]
+  },
+  {
+    "day": "Wednesday",
+    "isToday": false,
+    "schedule": [
+      {
+        "subject": "Manajemen Proses Bisnis",
+        "time": "07:30 - 10:00",
+        "lecturer": "Siti Fathuroh, S.Kom., M.Kom",
+        "room": "Lantai 6 Wing B-607"
+      },
+      {
+        "subject": "Tata Kelola Teknologi Informasi",
+        "time": "10:10 - 12:40",
+        "lecturer": "Ahmad Nasukha, S.Hum., M.S.I",
+        "room": "Lantai 6 Wing B-607"
+      }
+    ]
+  },
+  {
+    "day": "Thursday",
+    "isToday": false,
+    "schedule": [
+      {
+        "subject": "Komunikasi Bisnis dan Teknis",
+        "time": "07:30 - 10:00",
+        "lecturer": "Sugeng Wibowo, S.Kom., M.Kom",
+        "room": "Lantai 6 Wing B-607"
+      },
+      {
+        "subject": "Metodologi Penelitian dan Riset",
+        "time": "10:10 - 12:40",
+        "lecturer": "Asriana, M.Kom",
+        "room": "Lantai 6 Wing B-607"
+      }
+    ]
+  }
+]

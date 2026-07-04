@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@import 'leaflet/dist/leaflet.css';
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #0b0b0f;
+  color: white;
+  font-family: system-ui, sans-serif;
+  overflow-y: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  -webkit-overflow-scrolling: touch;
+}
+
+html, body, #__next {
+  height: 100%;
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none; 
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+button {
+  transition: all 0.2s ease;
+}
+button:active {
+  transform: scale(0.97);
+}
+
+
+
+.splash-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0b0b0f;
+  width: 100%;
+  height: 100%;
+}
+
+.splash-screen img {
+  animation: bounce 1s ease-out infinite;
+}
+
+@keyframes bounce {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+html,
+body,
+#__next {
+  min-height: -webkit-fill-available;
+}
+
+/* Fix flex overflow Safari */
+* {
+  min-width: 0;
+}
+
+/* Fix input/button style Safari */
+button,
+input,
+textarea,
+select {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 16px;
+}
+
+/* Fix tap highlight iOS */
+a,
+button,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Smooth rendering Safari */
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Prevent horizontal scroll bug */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* Fix image rendering */
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* Safari backdrop/filter support */
+.glass {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}

@@ -1,0 +1,34 @@
+  [
+    {
+      "id":"kosma",
+      "role": "Kosma",
+      "name": "Lili Purnamasari",
+      "photo": "/struktur/kosma.jpeg",
+      "bio": "Suka marah & ngatur kelas 😎",
+      "instagram": "https://www.instagram.com/lliprnm.sari?igsh=am52ZzdoMzNnbzFj"
+    },
+    {
+      "id":"wakosma",
+      "role": "Wakil Kosma",
+      "name": "Aghnina Wiladati",
+      "photo": "/struktur/wakosma.jpeg",
+      "bio": "Suka ngoding & ngatur kelas 😎",
+      "instagram": "https://www.instagram.com/aghninaw?igsh=cmJleTFnMHZqdDJx"
+    },
+    {
+      "id":"sekretaris",
+      "role": "Sekretaris",
+      "name": "Putri Rahmadani",
+      "photo": "/struktur/sekretaris.jpeg",
+      "bio": "Suka ngoding & ngatur kelas 😎",
+      "instagram": "https://www.instagram.com/ptrirhmdnii____?igsh=dnVvbXpheXBnZDl5"
+    },
+    {
+      "id":"bendahara",
+      "role": "Bendahara",
+      "name": "Rasti Farisyah",
+      "photo": "/struktur/bendahara.jpeg",
+      "bio": "Suka ngoding & ngatur kelas 😎",
+      "instagram": "https://www.instagram.com/rrastiifrsya?igsh=dnNnbDBwaXEyYWlu"
+    }
+  ]

@@ -1,0 +1,8 @@
+[
+  { "src": "/dokumentasi-1.jpeg", "caption": "Kegiatan Kelas", "kategori": "Akademik", "tanggal": "Maret 2026" },
+  { "src": "/img2.jpg", "caption": "Sesi Presentasi", "kategori": "Akademik", "tanggal": "Maret 2026" },
+  { "src": "/img3.jpg", "caption": "Foto Bersama", "kategori": "Sosial", "tanggal": "April 2026" },
+  { "src": "/img4.jpg", "caption": "Workshop Coding", "kategori": "Akademik", "tanggal": "April 2026" },
+  { "src": "/dokumentasi-1.jpeg", "caption": "Diskusi Kelompok", "kategori": "Sosial", "tanggal": "Mei 2026" },
+  { "src": "/img2.jpg", "caption": "Praktikum Lab", "kategori": "Akademik", "tanggal": "Mei 2026" }
+]

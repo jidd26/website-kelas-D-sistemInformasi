@@ -1,0 +1,78 @@
+# 📋 Handoff Summary — Web Kelas D (Next.js App Router)
+
+## Stack
+- Next.js App Router, Tailwind CSS, Framer Motion, React Icons
+- Database: Supabase + Prisma
+- Color scheme: `#F4F6F9` (bg), `#1a1a2e` (primary), `#c6ef45` (accent hijau)
+
+---
+
+## ✅ Yang Sudah Selesai
+
+### Pages
+- `app/auth/page.tsx` — Login page 1 page dengan toggle animasi Mahasiswa/Dosen
+- `app/jadwal/page.tsx` — Jadwal kuliah (light theme, 1 tombol login)
+- `app/dosen/dashboard/page.tsx` — Dashboard dosen (reskin dari plain style)
+- `app/mahasiswa/scan/page.tsx` — Scan QR absensi mahasiswa (reskin)
+
+### Components
+- `app/components/Navbar.tsx` — React Icons, light theme
+- `app/components/ActiveClassBanner.tsx` — Card berlangsung hijau
+
+### API & Logic
+- Login mahasiswa → `POST /api/login` → simpan ke `localStorage("mahasiswa")`
+- Login dosen → `POST /api/dosen/login` → simpan ke `localStorage("dosen")`
+- Redirect mahasiswa → `/mahasiswa/scan`
+- Redirect dosen → `/dosen/dashboard`
+- Logout → hapus localStorage + redirect `/auth`
+- `app/api/session/active/route.ts` → diupdate, ambil nama matkul dari DB + cocokkan jadwal dari JSON
+
+### Database (Supabase)
+- Tabel `Dosen` → sudah diisi 8 dosen
+- Tabel `Matkul` → sudah diisi 8 matkul, `tanggalMulai: 2026-03-03`
+- Tabel `Mahasiswa`, `Absen`, `Pertemuan` → sudah ada di schema
+
+---
+
+## ❌ Yang Belum Dikerjain
+
+- **Home page mahasiswa** `app/page.tsx` — design ada di Image 2:
+  - Header avatar + nama + bell
+  - Greeting "Welcome back, Alfa"
+  - Card LIVE NOW (matkul aktif + scan + lihat detail)
+  - Card tingkat kehadiran (circle progress 92%)
+  - Card navigasi kampus (peta + GPS)
+  - Bottom navbar (Home, Schedule, Scan bulat, Profile)
+
+---
+
+## 📁 Struktur Folder Penting
+```
+app/
+├── auth/page.tsx
+├── jadwal/page.tsx
+├── mahasiswa/scan/page.tsx
+├── dosen/dashboard/page.tsx
+├── components/
+│   ├── Navbar.tsx
+│   └── ActiveClassBanner.tsx
+├── data/jadwal.json
+└── api/
+    ├── login/route.ts          (mahasiswa)
+    ├── dosen/login/route.ts    (dosen)
+    ├── session/active/route.ts
+    ├── absen/route.ts
+    ├── absen/list/route.ts
+    ├── qr/generate/route.ts
+    └── pertemuan/generate/route.ts
+```
+
+---
+
+## ⚠️ Penting Diingat
+- localStorage key mahasiswa: `"mahasiswa"`, dosen: `"dosen"`
+- Nama tabel Prisma pakai kapital: `"Dosen"`, `"Matkul"`, `"Mahasiswa"` dll
+- Jadwal tetap dari JSON, session active dari database
+- Jangan ubah logic, cuma style!
+
+Copy paste ini ke conversation baru ya bro! 🔥

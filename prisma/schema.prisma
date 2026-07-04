@@ -1,0 +1,77 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Mahasiswa {
+  id        Int      @id @default(autoincrement())
+  nama      String
+  nim       String   @unique
+  createdAt DateTime @default(now())
+  password  String
+
+  absen     Absen[]
+}
+
+model Dosen {
+  id        Int      @id @default(autoincrement())
+  nama      String
+  nid       String   @unique
+  matkul    String   // 🔥 tetap (jangan dihapus)
+  password  String
+  createdAt DateTime @default(now())
+
+  absen     Absen[]
+
+  // 🔥 TAMBAHAN (relasi baru)
+  matkuls   Matkul[]
+}
+
+model Matkul {
+  id        Int      @id @default(autoincrement())
+  nama      String
+  dosenId   Int
+  tanggalMulai DateTime @default(now())
+
+  dosen     Dosen    @relation(fields: [dosenId], references: [id])
+  pertemuan Pertemuan[]
+}
+
+model Pertemuan {
+  id         Int      @id @default(autoincrement())
+  pertemuan  Int      // 1 - 16
+  tanggal    DateTime @default(now())
+
+  matkulId   Int
+  matkul     Matkul   @relation(fields: [matkulId], references: [id])
+
+  absensi    Absen[]
+}
+
+model Absen {
+  id          Int      @id @default(autoincrement())
+  waktu       DateTime @default(now())
+  status      String   @default("hadir")
+
+  mahasiswaId Int
+  mahasiswa   Mahasiswa @relation(fields: [mahasiswaId], references: [id])
+
+  dosenId     Int?
+  dosen       Dosen?    @relation(fields: [dosenId], references: [id])
+
+  // 🔥 TETAP (biar gak rusak sistem lama)
+  sessionId   String
+
+  // 🔥 TAMBAHAN BARU (pertemuan system)
+  pertemuanId Int?
+  pertemuan   Pertemuan? @relation(fields: [pertemuanId], references: [id])
+}
